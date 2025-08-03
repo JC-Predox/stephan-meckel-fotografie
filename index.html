@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stephan Meckel – Fotografie</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Open+Sans&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet">
+  <style>
+    :root {
+      --akzent: #9f563f;
+    }body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #fff;
+  color: #111;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+  background-color: #fff;
+}
+
+nav {
+  margin-top: 1rem;
+}
+
+nav a {
+  margin: 0 1rem;
+  font-weight: bold;
+  color: var(--akzent);
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+header img {
+  max-width: 1200px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.claim {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  margin-top: 1rem;
+  color: var(--akzent);
+  padding: 0 1rem;
+}
+
+.hero {
+  background-image: url('img/hero.jpg');
+  background-size: cover;
+  background-attachment: fixed;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.7);
+  padding: 0 1rem;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+section {
+  padding: 4rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.6s ease-in-out;
+}
+
+section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  letter-spacing: 0.5px;
+  color: var(--akzent);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.gallery a img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery a img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: #f4f4f4;
+  font-size: 0.9rem;
+}
+
+a {
+  color: var(--akzent);
+  word-break: break-word;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.social-icons {
+  margin-top: 1rem;
+}
+
+.social-icons a {
+  margin: 0 0.5rem;
+  font-size: 1.5rem;
+  color: var(--akzent);
+  transition: color 0.3s;
+  display: inline-block;
+}
+
+.social-icons a:hover {
+  color: #333;
+}
+
+.social-icons svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+.social-bio {
+  margin-top: 2rem;
+  font-style: italic;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+#backToTop {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: var(--akzent);
+  color: white;
+  border: none;
+  padding: 0.5rem 0.8rem;
+  border-radius: 5px;
+  cursor: pointer;
+  display: none;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+@media(max-width: 768px) {
+  .hero h2 {
+    font-size: 2rem;
+  }
+  .claim {
+    font-size: 1.5rem;
+  }
+  section {
+    padding: 3rem 1.5rem;
+  }
+}
+
+@media(max-width: 480px) {
+  .claim {
+    font-size: 1.3rem;
+  }
+  .hero h2 {
+    font-size: 1.7rem;
+  }
+  header img {
+    width: 90%;
+  }
+}
+
+  </style>
+</head>
+<body> <header>
+    <img src="img/header.png" alt="Stephan Meckel Fotografie">
+    <h2 class="claim">Authentische Fotografie. Echt.</h2>
+    <nav>
+      <a href="index.html">Startseite</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+  </header> <div class="hero">
+    <h2>Das echte Leben. Unbearbeitet.</h2>
+  </div> <section>
+    <h2>Über mich</h2>
+    <p>Ich bin Stephan – Fotograf mit Herz für das Ungeplante. Meine Kamera ist mein Notizbuch, das Licht mein Tintenfass. Ich jage keine perfekten Momente – ich warte, bis sie stolpern, lachen oder sich unbeobachtet fühlen. <br><br>
+    Keine Filter. Kein Glanz. Nur ehrliche Bilder. Und wenn der Himmel mal grau ist? Umso besser – dann leuchten die echten Farben.
+    </p>
+  </section> <section>
+    <h2>Galerie</h2>
+    <div class="gallery">
+      <a href="img/bild1.jpg" data-lightbox="fotos"><img src="img/bild1.jpg" alt="Foto 1"></a>
+      <a href="img/bild2.jpg" data-lightbox="fotos"><img src="img/bild2.jpg" alt="Foto 2"></a>
+      <a href="img/bild3.jpg" data-lightbox="fotos"><img src="img/bild3.jpg" alt="Foto 3"></a>
+      <a href="img/bild4.jpg" data-lightbox="fotos"><img src="img/bild4.jpg" alt="Foto 4"></a>
+    </div>
+  </section> <section>
+    <h2>Warum ohne Nachbearbeitung?</h2>
+    <p>Weil das echte Leben nicht weichgezeichnet ist. Weil jedes Staubkorn, jeder Schatten, jeder Lichtfleck Teil der Geschichte ist. Ich zeige, was da ist – nicht, was da sein könnte.</p>
+  </section> <section>
+    <h2>Kontakt</h2>
+    <p>Interesse an einem Shooting? Oder einfach neugierig? <br>
+Schreib mir: <a href="mailto:kontakt@stephan-meckel.de">kontakt@stephan-meckel.de</a></p>
+    <div class="social-icons">
+<a href="https://www.instagram.com/stephan_meckel/" title="Instagram" target="_blank" aria-label="Instagram">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zm9 1.5h-9A4 4 0 0 0 3.5 7.5v9a4 4 0 0 0 4 4h9a4 4 0 0 0 4-4v-9a4 4 0 0 0-4-4zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 1.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7zm4.75-.88a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"/></svg>
+      </a>
+<a href="https://www.facebook.com/Stephanmeckel" title="Facebook" target="_blank" aria-label="Facebook">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 5 3.66 9.13 8.44 9.88v-6.99H8.1v-2.89h2.34V9.41c0-2.31 1.38-3.59 3.5-3.59.7 0 1.45.12 1.45.12v1.61h-.82c-.8 0-1.05.5-1.05 1.02v1.23h2.01l-.32 2.89h-1.69v6.99C18.34 21.13 22 17 22 12z"/></svg>
+      </a>
+    </div>
+    <p class="social-bio">Folge mir auf Instagram oder Facebook für Einblicke hinter die Kulissen, neue Serien und spontane Momente aus meinem fotografischen Alltag.</p>
+  </section> <footer>
+&copy; 2025 <a href="https://stephan-meckel.de">stephan-meckel.de</a> – Echt. Unbearbeitet. Du. | <a href="blog.html">📖 Blog</a>
+  </footer><button id="backToTop">↑</button>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script> <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('section').forEach(section => {
+      observer.observe(section);
+    });
+
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      backToTop.style.display = window.scrollY > 300 ? 'block' : 'none';
+    });
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script></body>
+</html>
